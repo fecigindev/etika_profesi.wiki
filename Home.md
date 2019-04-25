@@ -4,4 +4,4 @@ Etika profesi adalah standar perilaku pribadi dan perusahaan yang di harapkan ol
 
 
 referensi:
-[https://en.wikipedia.org/wiki/Professional_ethics](Etika profesi)
+(Etika profesi)[https://en.wikipedia.org/wiki/Professional_ethics]
